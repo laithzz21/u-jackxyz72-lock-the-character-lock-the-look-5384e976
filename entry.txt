@@ -1,0 +1,8 @@
+LOCK THE LOOK
+1 Sheet: lock 5 anchors, never edit: silhouette, face, hair/hat, palette(3 hex), prop. Nori: teal frog, cream belly, orange scarf, lantern, chipped left tooth.
+2 Refs: front/side/back/3-4 + neutral/grin/shock, plain bg, same light. Image refs every shot; never text-only.
+3 Template (verbatim, swap action only): [Nori+anchors]+[action]+[locked medium,35mm]+[same room/light]+[neg:no redesign/new clothes/extra limbs/morph].
+4 Continuity: same model/version+seed family, wardrobe locked (scarf+lantern), props same side, reuse bg plate. 4 takes, pick anchor-true, chain last frame as next first.
+5 Voice: one licensed/cloned voice, fixed pitch/speed; guide first, lip-sync to it; same room tone/music; small mouth, no shouting closeups.
+6 QC/export: freeze-check anchors/tooth/scarf/hands; reject drift, upscale after QC; 1080x1920/16:9,24fps,sRGB,captions last.
+7 Drift: raise ref weight, 3-5s shots, drop synonyms (frog/toad), restate negatives, regenerate; never patch wrong face.
